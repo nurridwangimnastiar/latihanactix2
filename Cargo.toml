@@ -1,0 +1,9 @@
+[package]
+name = "latihanactix2"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+actix-web = "4.4"       # Kerangka kerja web
+tera = "1.19"           # Mesin template
+serde = { version = "1.0", features = ["derive"] } # Untuk mengelola data

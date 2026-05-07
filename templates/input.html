@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <title>Input Tiga Angka</title>
+    <style>
+        .form-group {
+            margin: 10px 0;
+        }
+        label {
+            display: inline-block;
+            width: 80px;
+        }
+    </style>
+</head>
+<body>
+    <h1>Masukkan Tiga Angka</h1>
+    <form method="POST" action="/proses">
+        <div class="form-group">
+            <label for="angka1">Angka 1:</label>
+            <input type="number" id="angka1" name="angka1" required>
+        </div>
+        <div class="form-group">
+            <label for="angka2">Angka 2:</label>
+            <input type="number" id="angka2" name="angka2" required>
+        </div>
+        <div class="form-group">
+            <label for="angka3">Angka 3:</label>
+            <input type="number" id="angka3" name="angka3" required>
+        </div>
+        <br>
+        <button type="submit">Jumlahkan</button>
+    </form>
+</body>
+</html>
